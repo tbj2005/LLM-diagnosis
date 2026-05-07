@@ -1,0 +1,33 @@
+{
+  "task": "inference_rate25ms_separate_measurements",
+  "source_root": "E:\\pcap\\推理",
+  "output_dir": "D:\\pythonproject\\hyper-optical\\inference\\rate25ms_separate",
+  "include_dirs": [
+    "推理1",
+    "推理30"
+  ],
+  "selected_capture_dirs": [
+    "推理1",
+    "推理30"
+  ],
+  "measurement_assumption": "Selected folders are independent measurements of the same workload on different ports. They are NOT simultaneous captures.",
+  "processing_policy": "Each folder is loaded, sorted, binned, and plotted independently. No cross-folder timestamp merge, no total rate curve.",
+  "bin_ms": 25.0,
+  "bin_definition": "rate_bps = bytes * 8 / (25.0 ms)",
+  "burst_detection": "disabled",
+  "iteration_detection": "disabled",
+  "fill_zero_bins": true,
+  "save_packet_sequence": true,
+  "make_overlay_plot": false,
+  "outputs": {
+    "capture_group_summary": "D:\\pythonproject\\hyper-optical\\inference\\rate25ms_separate\\capture_group_summary.csv",
+    "queue_summary": "D:\\pythonproject\\hyper-optical\\inference\\rate25ms_separate\\queue_summary.csv",
+    "rate_timeseries_by_folder": "D:\\pythonproject\\hyper-optical\\inference\\rate25ms_separate\\rate_timeseries_by_folder.csv",
+    "capture_input_manifest": "D:\\pythonproject\\hyper-optical\\inference\\rate25ms_separate\\capture_input_manifest.json"
+  },
+  "plot_files": [
+    "D:\\pythonproject\\hyper-optical\\inference\\rate25ms_separate\\推理1\\plot_rate_25ms.png",
+    "D:\\pythonproject\\hyper-optical\\inference\\rate25ms_separate\\推理30\\plot_rate_25ms.png"
+  ],
+  "elapsed_s": 59.27240800857544
+}

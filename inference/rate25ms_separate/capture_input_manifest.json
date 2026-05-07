@@ -1,0 +1,642 @@
+[
+  {
+    "capture_group": "推理1",
+    "source_dir": "E:\\pcap\\推理\\推理1",
+    "pcap_count": 39,
+    "packet_count": 1412887,
+    "pcaps": [
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q0.pcap",
+        "pcap_file_relative": "cap_q0.pcap",
+        "queue_id": 0,
+        "packet_count": 35301,
+        "first_ts": 1775206068.909892,
+        "last_ts": 1775206069.858683
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q1.pcap",
+        "pcap_file_relative": "cap_q1.pcap",
+        "queue_id": 1,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q2.pcap",
+        "pcap_file_relative": "cap_q2.pcap",
+        "queue_id": 2,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q3.pcap",
+        "pcap_file_relative": "cap_q3.pcap",
+        "queue_id": 3,
+        "packet_count": 26259,
+        "first_ts": 1775206068.92801,
+        "last_ts": 1775206071.62417
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q4.pcap",
+        "pcap_file_relative": "cap_q4.pcap",
+        "queue_id": 4,
+        "packet_count": 35066,
+        "first_ts": 1775206068.909875,
+        "last_ts": 1775206069.859378
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q5.pcap",
+        "pcap_file_relative": "cap_q5.pcap",
+        "queue_id": 5,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q6.pcap",
+        "pcap_file_relative": "cap_q6.pcap",
+        "queue_id": 6,
+        "packet_count": 89550,
+        "first_ts": 1775206068.909897,
+        "last_ts": 1775206071.622894
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q7.pcap",
+        "pcap_file_relative": "cap_q7.pcap",
+        "queue_id": 7,
+        "packet_count": 35763,
+        "first_ts": 1775206068.909872,
+        "last_ts": 1775206069.859151
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q8.pcap",
+        "pcap_file_relative": "cap_q8.pcap",
+        "queue_id": 8,
+        "packet_count": 44082,
+        "first_ts": 1775206068.909871,
+        "last_ts": 1775206071.622897
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q9.pcap",
+        "pcap_file_relative": "cap_q9.pcap",
+        "queue_id": 9,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q10.pcap",
+        "pcap_file_relative": "cap_q10.pcap",
+        "queue_id": 10,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q11.pcap",
+        "pcap_file_relative": "cap_q11.pcap",
+        "queue_id": 11,
+        "packet_count": 70364,
+        "first_ts": 1775206068.909878,
+        "last_ts": 1775206071.622838
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q12.pcap",
+        "pcap_file_relative": "cap_q12.pcap",
+        "queue_id": 12,
+        "packet_count": 28855,
+        "first_ts": 1775206068.927912,
+        "last_ts": 1775206071.622907
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q13.pcap",
+        "pcap_file_relative": "cap_q13.pcap",
+        "queue_id": 13,
+        "packet_count": 52637,
+        "first_ts": 1775206068.928094,
+        "last_ts": 1775206071.622917
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q14.pcap",
+        "pcap_file_relative": "cap_q14.pcap",
+        "queue_id": 14,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q15.pcap",
+        "pcap_file_relative": "cap_q15.pcap",
+        "queue_id": 15,
+        "packet_count": 61230,
+        "first_ts": 1775206068.909985,
+        "last_ts": 1775206071.62288
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q16.pcap",
+        "pcap_file_relative": "cap_q16.pcap",
+        "queue_id": 16,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q17.pcap",
+        "pcap_file_relative": "cap_q17.pcap",
+        "queue_id": 17,
+        "packet_count": 52446,
+        "first_ts": 1775206068.927923,
+        "last_ts": 1775206071.62511
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q18.pcap",
+        "pcap_file_relative": "cap_q18.pcap",
+        "queue_id": 18,
+        "packet_count": 52451,
+        "first_ts": 1775206068.927927,
+        "last_ts": 1775206071.625094
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q19.pcap",
+        "pcap_file_relative": "cap_q19.pcap",
+        "queue_id": 19,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q20.pcap",
+        "pcap_file_relative": "cap_q20.pcap",
+        "queue_id": 20,
+        "packet_count": 26334,
+        "first_ts": 1775206068.927934,
+        "last_ts": 1775206071.622799
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q21.pcap",
+        "pcap_file_relative": "cap_q21.pcap",
+        "queue_id": 21,
+        "packet_count": 17874,
+        "first_ts": 1775206068.909871,
+        "last_ts": 1775206069.858926
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q22.pcap",
+        "pcap_file_relative": "cap_q22.pcap",
+        "queue_id": 22,
+        "packet_count": 43710,
+        "first_ts": 1775206068.910007,
+        "last_ts": 1775206071.622794
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q23.pcap",
+        "pcap_file_relative": "cap_q23.pcap",
+        "queue_id": 23,
+        "packet_count": 17367,
+        "first_ts": 1775206068.909989,
+        "last_ts": 1775206069.859116
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q24.pcap",
+        "pcap_file_relative": "cap_q24.pcap",
+        "queue_id": 24,
+        "packet_count": 35182,
+        "first_ts": 1775206068.909871,
+        "last_ts": 1775206069.858842
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q25.pcap",
+        "pcap_file_relative": "cap_q25.pcap",
+        "queue_id": 25,
+        "packet_count": 17490,
+        "first_ts": 1775206068.91,
+        "last_ts": 1775206069.858841
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q26.pcap",
+        "pcap_file_relative": "cap_q26.pcap",
+        "queue_id": 26,
+        "packet_count": 69940,
+        "first_ts": 1775206068.910014,
+        "last_ts": 1775206071.622915
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q27.pcap",
+        "pcap_file_relative": "cap_q27.pcap",
+        "queue_id": 27,
+        "packet_count": 105020,
+        "first_ts": 1775206068.909871,
+        "last_ts": 1775206071.622916
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q28.pcap",
+        "pcap_file_relative": "cap_q28.pcap",
+        "queue_id": 28,
+        "packet_count": 26311,
+        "first_ts": 1775206068.927925,
+        "last_ts": 1775206071.6229
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q29.pcap",
+        "pcap_file_relative": "cap_q29.pcap",
+        "queue_id": 29,
+        "packet_count": 96553,
+        "first_ts": 1775206068.909886,
+        "last_ts": 1775206071.62291
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q30.pcap",
+        "pcap_file_relative": "cap_q30.pcap",
+        "queue_id": 30,
+        "packet_count": 98953,
+        "first_ts": 1775206068.909871,
+        "last_ts": 1775206071.622917
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q31.pcap",
+        "pcap_file_relative": "cap_q31.pcap",
+        "queue_id": 31,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q32.pcap",
+        "pcap_file_relative": "cap_q32.pcap",
+        "queue_id": 32,
+        "packet_count": 70051,
+        "first_ts": 1775206068.910004,
+        "last_ts": 1775206071.622866
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q33.pcap",
+        "pcap_file_relative": "cap_q33.pcap",
+        "queue_id": 33,
+        "packet_count": 46100,
+        "first_ts": 1775206068.909872,
+        "last_ts": 1775206071.622891
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q34.pcap",
+        "pcap_file_relative": "cap_q34.pcap",
+        "queue_id": 34,
+        "packet_count": 35117,
+        "first_ts": 1775206068.90988,
+        "last_ts": 1775206069.859236
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q35.pcap",
+        "pcap_file_relative": "cap_q35.pcap",
+        "queue_id": 35,
+        "packet_count": 43987,
+        "first_ts": 1775206068.909902,
+        "last_ts": 1775206071.622857
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q36.pcap",
+        "pcap_file_relative": "cap_q36.pcap",
+        "queue_id": 36,
+        "packet_count": 52773,
+        "first_ts": 1775206068.928026,
+        "last_ts": 1775206071.622916
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q37.pcap",
+        "pcap_file_relative": "cap_q37.pcap",
+        "queue_id": 37,
+        "packet_count": 26121,
+        "first_ts": 1775206068.928007,
+        "last_ts": 1775206071.622908
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理1\\cap_q38.pcap",
+        "pcap_file_relative": "cap_q38.pcap",
+        "queue_id": 38,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      }
+    ]
+  },
+  {
+    "capture_group": "推理30",
+    "source_dir": "E:\\pcap\\推理\\推理30",
+    "pcap_count": 39,
+    "packet_count": 1343414,
+    "pcaps": [
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q0.pcap",
+        "pcap_file_relative": "cap_q0.pcap",
+        "queue_id": 0,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q1.pcap",
+        "pcap_file_relative": "cap_q1.pcap",
+        "queue_id": 1,
+        "packet_count": 68518,
+        "first_ts": 1775205888.562716,
+        "last_ts": 1775205891.267626
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q2.pcap",
+        "pcap_file_relative": "cap_q2.pcap",
+        "queue_id": 2,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q3.pcap",
+        "pcap_file_relative": "cap_q3.pcap",
+        "queue_id": 3,
+        "packet_count": 109979,
+        "first_ts": 1775205888.562743,
+        "last_ts": 1775205891.267626
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q4.pcap",
+        "pcap_file_relative": "cap_q4.pcap",
+        "queue_id": 4,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q5.pcap",
+        "pcap_file_relative": "cap_q5.pcap",
+        "queue_id": 5,
+        "packet_count": 41936,
+        "first_ts": 1775205888.562709,
+        "last_ts": 1775205891.267549
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q6.pcap",
+        "pcap_file_relative": "cap_q6.pcap",
+        "queue_id": 6,
+        "packet_count": 109593,
+        "first_ts": 1775205888.562703,
+        "last_ts": 1775205891.267577
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q7.pcap",
+        "pcap_file_relative": "cap_q7.pcap",
+        "queue_id": 7,
+        "packet_count": 30468,
+        "first_ts": 1775205888.57464,
+        "last_ts": 1775205889.151271
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q8.pcap",
+        "pcap_file_relative": "cap_q8.pcap",
+        "queue_id": 8,
+        "packet_count": 43539,
+        "first_ts": 1775205888.562764,
+        "last_ts": 1775205891.267596
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q9.pcap",
+        "pcap_file_relative": "cap_q9.pcap",
+        "queue_id": 9,
+        "packet_count": 26568,
+        "first_ts": 1775205888.562722,
+        "last_ts": 1775205891.26751
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q10.pcap",
+        "pcap_file_relative": "cap_q10.pcap",
+        "queue_id": 10,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q11.pcap",
+        "pcap_file_relative": "cap_q11.pcap",
+        "queue_id": 11,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q12.pcap",
+        "pcap_file_relative": "cap_q12.pcap",
+        "queue_id": 12,
+        "packet_count": 55476,
+        "first_ts": 1775205888.562717,
+        "last_ts": 1775205891.267614
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q13.pcap",
+        "pcap_file_relative": "cap_q13.pcap",
+        "queue_id": 13,
+        "packet_count": 83458,
+        "first_ts": 1775205881.431751,
+        "last_ts": 1775205912.465065
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q14.pcap",
+        "pcap_file_relative": "cap_q14.pcap",
+        "queue_id": 14,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q15.pcap",
+        "pcap_file_relative": "cap_q15.pcap",
+        "queue_id": 15,
+        "packet_count": 15328,
+        "first_ts": 1775205888.574656,
+        "last_ts": 1775205889.1512
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q16.pcap",
+        "pcap_file_relative": "cap_q16.pcap",
+        "queue_id": 16,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q17.pcap",
+        "pcap_file_relative": "cap_q17.pcap",
+        "queue_id": 17,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q18.pcap",
+        "pcap_file_relative": "cap_q18.pcap",
+        "queue_id": 18,
+        "packet_count": 26371,
+        "first_ts": 1775205888.562783,
+        "last_ts": 1775205891.267584
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q19.pcap",
+        "pcap_file_relative": "cap_q19.pcap",
+        "queue_id": 19,
+        "packet_count": 32647,
+        "first_ts": 1775205888.574641,
+        "last_ts": 1775205889.151176
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q20.pcap",
+        "pcap_file_relative": "cap_q20.pcap",
+        "queue_id": 20,
+        "packet_count": 26362,
+        "first_ts": 1775205888.56273,
+        "last_ts": 1775205891.267534
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q21.pcap",
+        "pcap_file_relative": "cap_q21.pcap",
+        "queue_id": 21,
+        "packet_count": 15388,
+        "first_ts": 1775205888.574785,
+        "last_ts": 1775205889.151027
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q22.pcap",
+        "pcap_file_relative": "cap_q22.pcap",
+        "queue_id": 22,
+        "packet_count": 14993,
+        "first_ts": 1775205888.574864,
+        "last_ts": 1775205889.153172
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q23.pcap",
+        "pcap_file_relative": "cap_q23.pcap",
+        "queue_id": 23,
+        "packet_count": 52964,
+        "first_ts": 1775205888.562768,
+        "last_ts": 1775205891.267625
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q24.pcap",
+        "pcap_file_relative": "cap_q24.pcap",
+        "queue_id": 24,
+        "packet_count": 70978,
+        "first_ts": 1775205888.562696,
+        "last_ts": 1775205891.267576
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q25.pcap",
+        "pcap_file_relative": "cap_q25.pcap",
+        "queue_id": 25,
+        "packet_count": 30906,
+        "first_ts": 1775205881.430013,
+        "last_ts": 1775205912.463762
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q26.pcap",
+        "pcap_file_relative": "cap_q26.pcap",
+        "queue_id": 26,
+        "packet_count": 41608,
+        "first_ts": 1775205888.562717,
+        "last_ts": 1775205891.267553
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q27.pcap",
+        "pcap_file_relative": "cap_q27.pcap",
+        "queue_id": 27,
+        "packet_count": 30582,
+        "first_ts": 1775205888.574661,
+        "last_ts": 1775205889.151195
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q28.pcap",
+        "pcap_file_relative": "cap_q28.pcap",
+        "queue_id": 28,
+        "packet_count": 83189,
+        "first_ts": 1775205888.562705,
+        "last_ts": 1775205891.267616
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q29.pcap",
+        "pcap_file_relative": "cap_q29.pcap",
+        "queue_id": 29,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q30.pcap",
+        "pcap_file_relative": "cap_q30.pcap",
+        "queue_id": 30,
+        "packet_count": 45082,
+        "first_ts": 1775205888.57485,
+        "last_ts": 1775205889.152321
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q31.pcap",
+        "pcap_file_relative": "cap_q31.pcap",
+        "queue_id": 31,
+        "packet_count": 26292,
+        "first_ts": 1775205888.562734,
+        "last_ts": 1775205891.267455
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q32.pcap",
+        "pcap_file_relative": "cap_q32.pcap",
+        "queue_id": 32,
+        "packet_count": 0,
+        "first_ts": null,
+        "last_ts": null
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q33.pcap",
+        "pcap_file_relative": "cap_q33.pcap",
+        "queue_id": 33,
+        "packet_count": 83371,
+        "first_ts": 1775205888.56275,
+        "last_ts": 1775205891.267602
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q34.pcap",
+        "pcap_file_relative": "cap_q34.pcap",
+        "queue_id": 34,
+        "packet_count": 52681,
+        "first_ts": 1775205888.562778,
+        "last_ts": 1775205891.267575
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q35.pcap",
+        "pcap_file_relative": "cap_q35.pcap",
+        "queue_id": 35,
+        "packet_count": 41677,
+        "first_ts": 1775205888.5628,
+        "last_ts": 1775205891.26761
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q36.pcap",
+        "pcap_file_relative": "cap_q36.pcap",
+        "queue_id": 36,
+        "packet_count": 26468,
+        "first_ts": 1775205888.562713,
+        "last_ts": 1775205891.26755
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q37.pcap",
+        "pcap_file_relative": "cap_q37.pcap",
+        "queue_id": 37,
+        "packet_count": 26490,
+        "first_ts": 1775205888.562739,
+        "last_ts": 1775205891.267529
+      },
+      {
+        "pcap_file": "E:\\pcap\\推理\\推理30\\cap_q38.pcap",
+        "pcap_file_relative": "cap_q38.pcap",
+        "queue_id": 38,
+        "packet_count": 30502,
+        "first_ts": 1775205888.57465,
+        "last_ts": 1775205889.151309
+      }
+    ]
+  }
+]

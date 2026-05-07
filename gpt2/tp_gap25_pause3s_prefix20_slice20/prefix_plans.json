@@ -1,0 +1,498 @@
+{
+  "训练TP 1-前50": {
+    "capture_port": "训练TP 1-前50",
+    "source_dir": "E:\\pcap\\训练\\TP\\训练TP 1-前50",
+    "prefix_mode": "packet",
+    "prefix_ratio": 0.2,
+    "pcap_count": 39,
+    "pcaps": [
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q0.pcap",
+        "queue_id": 0,
+        "packet_count": 564813,
+        "keep_count": 112963
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q1.pcap",
+        "queue_id": 1,
+        "packet_count": 1067878,
+        "keep_count": 213576
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q2.pcap",
+        "queue_id": 2,
+        "packet_count": 985953,
+        "keep_count": 197191
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q3.pcap",
+        "queue_id": 3,
+        "packet_count": 664177,
+        "keep_count": 132836
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q4.pcap",
+        "queue_id": 4,
+        "packet_count": 784452,
+        "keep_count": 156891
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q5.pcap",
+        "queue_id": 5,
+        "packet_count": 806922,
+        "keep_count": 161385
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q6.pcap",
+        "queue_id": 6,
+        "packet_count": 1046567,
+        "keep_count": 209314
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q7.pcap",
+        "queue_id": 7,
+        "packet_count": 573696,
+        "keep_count": 114740
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q8.pcap",
+        "queue_id": 8,
+        "packet_count": 549191,
+        "keep_count": 109839
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q9.pcap",
+        "queue_id": 9,
+        "packet_count": 782962,
+        "keep_count": 156593
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q10.pcap",
+        "queue_id": 10,
+        "packet_count": 1030888,
+        "keep_count": 206178
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q11.pcap",
+        "queue_id": 11,
+        "packet_count": 948500,
+        "keep_count": 189700
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q12.pcap",
+        "queue_id": 12,
+        "packet_count": 924672,
+        "keep_count": 184935
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q13.pcap",
+        "queue_id": 13,
+        "packet_count": 562165,
+        "keep_count": 112433
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q14.pcap",
+        "queue_id": 14,
+        "packet_count": 660369,
+        "keep_count": 132074
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q15.pcap",
+        "queue_id": 15,
+        "packet_count": 847677,
+        "keep_count": 169536
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q16.pcap",
+        "queue_id": 16,
+        "packet_count": 647843,
+        "keep_count": 129569
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q17.pcap",
+        "queue_id": 17,
+        "packet_count": 680823,
+        "keep_count": 136165
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q18.pcap",
+        "queue_id": 18,
+        "packet_count": 686845,
+        "keep_count": 137369
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q19.pcap",
+        "queue_id": 19,
+        "packet_count": 718229,
+        "keep_count": 143646
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q20.pcap",
+        "queue_id": 20,
+        "packet_count": 895993,
+        "keep_count": 179199
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q21.pcap",
+        "queue_id": 21,
+        "packet_count": 1031535,
+        "keep_count": 206307
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q22.pcap",
+        "queue_id": 22,
+        "packet_count": 679040,
+        "keep_count": 135808
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q23.pcap",
+        "queue_id": 23,
+        "packet_count": 796047,
+        "keep_count": 159210
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q24.pcap",
+        "queue_id": 24,
+        "packet_count": 748065,
+        "keep_count": 149613
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q25.pcap",
+        "queue_id": 25,
+        "packet_count": 625892,
+        "keep_count": 125179
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q26.pcap",
+        "queue_id": 26,
+        "packet_count": 1042004,
+        "keep_count": 208401
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q27.pcap",
+        "queue_id": 27,
+        "packet_count": 801962,
+        "keep_count": 160393
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q28.pcap",
+        "queue_id": 28,
+        "packet_count": 883455,
+        "keep_count": 176691
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q29.pcap",
+        "queue_id": 29,
+        "packet_count": 828098,
+        "keep_count": 165620
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q30.pcap",
+        "queue_id": 30,
+        "packet_count": 943730,
+        "keep_count": 188746
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q31.pcap",
+        "queue_id": 31,
+        "packet_count": 1064510,
+        "keep_count": 212902
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q32.pcap",
+        "queue_id": 32,
+        "packet_count": 709477,
+        "keep_count": 141896
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q33.pcap",
+        "queue_id": 33,
+        "packet_count": 780569,
+        "keep_count": 156114
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q34.pcap",
+        "queue_id": 34,
+        "packet_count": 795171,
+        "keep_count": 159035
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q35.pcap",
+        "queue_id": 35,
+        "packet_count": 715253,
+        "keep_count": 143051
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q36.pcap",
+        "queue_id": 36,
+        "packet_count": 1115972,
+        "keep_count": 223195
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q37.pcap",
+        "queue_id": 37,
+        "packet_count": 637476,
+        "keep_count": 127496
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 1-前50\\cap_q38.pcap",
+        "queue_id": 38,
+        "packet_count": 894354,
+        "keep_count": 178871
+      }
+    ],
+    "port_start_ts": null,
+    "port_end_ts": null,
+    "port_duration_s": null,
+    "cutoff_ts": null,
+    "packet_count_scanned_for_prefix": 31523225
+  },
+  "训练TP 30-前50": {
+    "capture_port": "训练TP 30-前50",
+    "source_dir": "E:\\pcap\\训练\\TP\\训练TP 30-前50",
+    "prefix_mode": "packet",
+    "prefix_ratio": 0.2,
+    "pcap_count": 39,
+    "pcaps": [
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q0.pcap",
+        "queue_id": 0,
+        "packet_count": 962817,
+        "keep_count": 192564
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q1.pcap",
+        "queue_id": 1,
+        "packet_count": 1042460,
+        "keep_count": 208492
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q2.pcap",
+        "queue_id": 2,
+        "packet_count": 607695,
+        "keep_count": 121539
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q3.pcap",
+        "queue_id": 3,
+        "packet_count": 1227344,
+        "keep_count": 245469
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q4.pcap",
+        "queue_id": 4,
+        "packet_count": 728841,
+        "keep_count": 145769
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q5.pcap",
+        "queue_id": 5,
+        "packet_count": 1077988,
+        "keep_count": 215598
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q6.pcap",
+        "queue_id": 6,
+        "packet_count": 911977,
+        "keep_count": 182396
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q7.pcap",
+        "queue_id": 7,
+        "packet_count": 780118,
+        "keep_count": 156024
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q8.pcap",
+        "queue_id": 8,
+        "packet_count": 572373,
+        "keep_count": 114475
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q9.pcap",
+        "queue_id": 9,
+        "packet_count": 848796,
+        "keep_count": 169760
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q10.pcap",
+        "queue_id": 10,
+        "packet_count": 754466,
+        "keep_count": 150894
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q11.pcap",
+        "queue_id": 11,
+        "packet_count": 820779,
+        "keep_count": 164156
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q12.pcap",
+        "queue_id": 12,
+        "packet_count": 759109,
+        "keep_count": 151822
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q13.pcap",
+        "queue_id": 13,
+        "packet_count": 1222130,
+        "keep_count": 244426
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q14.pcap",
+        "queue_id": 14,
+        "packet_count": 801132,
+        "keep_count": 160227
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q15.pcap",
+        "queue_id": 15,
+        "packet_count": 673824,
+        "keep_count": 134765
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q16.pcap",
+        "queue_id": 16,
+        "packet_count": 719716,
+        "keep_count": 143944
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q17.pcap",
+        "queue_id": 17,
+        "packet_count": 537372,
+        "keep_count": 107475
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q18.pcap",
+        "queue_id": 18,
+        "packet_count": 722222,
+        "keep_count": 144445
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q19.pcap",
+        "queue_id": 19,
+        "packet_count": 729430,
+        "keep_count": 145886
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q20.pcap",
+        "queue_id": 20,
+        "packet_count": 957697,
+        "keep_count": 191540
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q21.pcap",
+        "queue_id": 21,
+        "packet_count": 910149,
+        "keep_count": 182030
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q22.pcap",
+        "queue_id": 22,
+        "packet_count": 858017,
+        "keep_count": 171604
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q23.pcap",
+        "queue_id": 23,
+        "packet_count": 841298,
+        "keep_count": 168260
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q24.pcap",
+        "queue_id": 24,
+        "packet_count": 760606,
+        "keep_count": 152122
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q25.pcap",
+        "queue_id": 25,
+        "packet_count": 492614,
+        "keep_count": 98523
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q26.pcap",
+        "queue_id": 26,
+        "packet_count": 553015,
+        "keep_count": 110603
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q27.pcap",
+        "queue_id": 27,
+        "packet_count": 530126,
+        "keep_count": 106026
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q28.pcap",
+        "queue_id": 28,
+        "packet_count": 1088898,
+        "keep_count": 217780
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q29.pcap",
+        "queue_id": 29,
+        "packet_count": 382313,
+        "keep_count": 76463
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q30.pcap",
+        "queue_id": 30,
+        "packet_count": 767951,
+        "keep_count": 153591
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q31.pcap",
+        "queue_id": 31,
+        "packet_count": 882190,
+        "keep_count": 176438
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q32.pcap",
+        "queue_id": 32,
+        "packet_count": 1104090,
+        "keep_count": 220818
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q33.pcap",
+        "queue_id": 33,
+        "packet_count": 802458,
+        "keep_count": 160492
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q34.pcap",
+        "queue_id": 34,
+        "packet_count": 679906,
+        "keep_count": 135982
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q35.pcap",
+        "queue_id": 35,
+        "packet_count": 709348,
+        "keep_count": 141870
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q36.pcap",
+        "queue_id": 36,
+        "packet_count": 1101122,
+        "keep_count": 220225
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q37.pcap",
+        "queue_id": 37,
+        "packet_count": 744866,
+        "keep_count": 148974
+      },
+      {
+        "pcap_file": "E:\\pcap\\训练\\TP\\训练TP 30-前50\\cap_q38.pcap",
+        "queue_id": 38,
+        "packet_count": 819577,
+        "keep_count": 163916
+      }
+    ],
+    "port_start_ts": null,
+    "port_end_ts": null,
+    "port_duration_s": null,
+    "cutoff_ts": null,
+    "packet_count_scanned_for_prefix": 31486830
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "capture_group": "llama_pp_247上",
+  "source_dir": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上",
+  "prefix_mode": "time",
+  "prefix_ratio": 0.2,
+  "start_ts": 1776484989.789783,
+  "end_ts": 1776485080.694665,
+  "duration_s": 90.90488195419312,
+  "cutoff_ts": 1776485007.9707594,
+  "pcap_count": 31,
+  "packet_count_scanned_for_prefix": 3596259,
+  "pcaps": [
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q0.pcap",
+      "pcap_file_relative": "cap_q0.pcap",
+      "queue_id": 0,
+      "first_ts": 1776484991.427972,
+      "last_ts": 1776485080.500661,
+      "packet_count_scanned": 13008
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q1.pcap",
+      "pcap_file_relative": "cap_q1.pcap",
+      "queue_id": 1,
+      "first_ts": 1776484989.790285,
+      "last_ts": 1776484989.790285,
+      "packet_count_scanned": 1
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q2.pcap",
+      "pcap_file_relative": "cap_q2.pcap",
+      "queue_id": 2,
+      "first_ts": 1776484989.789783,
+      "last_ts": 1776485080.639274,
+      "packet_count_scanned": 208898
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q3.pcap",
+      "pcap_file_relative": "cap_q3.pcap",
+      "queue_id": 3,
+      "first_ts": 1776484989.790257,
+      "last_ts": 1776484989.790257,
+      "packet_count_scanned": 1
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q4.pcap",
+      "pcap_file_relative": "cap_q4.pcap",
+      "queue_id": 4,
+      "first_ts": 1776484991.427796,
+      "last_ts": 1776485080.694664,
+      "packet_count_scanned": 460987
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q5.pcap",
+      "pcap_file_relative": "cap_q5.pcap",
+      "queue_id": 5,
+      "first_ts": 1776484991.809381,
+      "last_ts": 1776485080.642814,
+      "packet_count_scanned": 626688
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q6.pcap",
+      "pcap_file_relative": "cap_q6.pcap",
+      "queue_id": 6,
+      "first_ts": 1776484989.790257,
+      "last_ts": 1776484989.790257,
+      "packet_count_scanned": 1
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q7.pcap",
+      "pcap_file_relative": "cap_q7.pcap",
+      "queue_id": 7,
+      "first_ts": null,
+      "last_ts": null,
+      "packet_count_scanned": 0
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q8.pcap",
+      "pcap_file_relative": "cap_q8.pcap",
+      "queue_id": 8,
+      "first_ts": 1776484989.790279,
+      "last_ts": 1776485080.641203,
+      "packet_count_scanned": 632351
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q9.pcap",
+      "pcap_file_relative": "cap_q9.pcap",
+      "queue_id": 9,
+      "first_ts": null,
+      "last_ts": null,
+      "packet_count_scanned": 0
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q10.pcap",
+      "pcap_file_relative": "cap_q10.pcap",
+      "queue_id": 10,
+      "first_ts": 1776484989.790276,
+      "last_ts": 1776484989.790284,
+      "packet_count_scanned": 2
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q11.pcap",
+      "pcap_file_relative": "cap_q11.pcap",
+      "queue_id": 11,
+      "first_ts": 1776484989.789783,
+      "last_ts": 1776484989.789783,
+      "packet_count_scanned": 1
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q12.pcap",
+      "pcap_file_relative": "cap_q12.pcap",
+      "queue_id": 12,
+      "first_ts": 1776484991.427972,
+      "last_ts": 1776485080.642141,
+      "packet_count_scanned": 221862
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q13.pcap",
+      "pcap_file_relative": "cap_q13.pcap",
+      "queue_id": 13,
+      "first_ts": 1776484991.427784,
+      "last_ts": 1776485080.498346,
+      "packet_count_scanned": 12580
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q14.pcap",
+      "pcap_file_relative": "cap_q14.pcap",
+      "queue_id": 14,
+      "first_ts": null,
+      "last_ts": null,
+      "packet_count_scanned": 0
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q15.pcap",
+      "pcap_file_relative": "cap_q15.pcap",
+      "queue_id": 15,
+      "first_ts": 1776484989.790284,
+      "last_ts": 1776484989.790284,
+      "packet_count_scanned": 1
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q16.pcap",
+      "pcap_file_relative": "cap_q16.pcap",
+      "queue_id": 16,
+      "first_ts": 1776484991.809368,
+      "last_ts": 1776485080.639332,
+      "packet_count_scanned": 208896
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q17.pcap",
+      "pcap_file_relative": "cap_q17.pcap",
+      "queue_id": 17,
+      "first_ts": 1776484991.427778,
+      "last_ts": 1776485080.498344,
+      "packet_count_scanned": 12576
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q18.pcap",
+      "pcap_file_relative": "cap_q18.pcap",
+      "queue_id": 18,
+      "first_ts": 1776484991.427771,
+      "last_ts": 1776485080.694354,
+      "packet_count_scanned": 19207
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q19.pcap",
+      "pcap_file_relative": "cap_q19.pcap",
+      "queue_id": 19,
+      "first_ts": 1776484991.428202,
+      "last_ts": 1776485080.640334,
+      "packet_count_scanned": 222028
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q20.pcap",
+      "pcap_file_relative": "cap_q20.pcap",
+      "queue_id": 20,
+      "first_ts": 1776484991.427951,
+      "last_ts": 1776485080.694665,
+      "packet_count_scanned": 443217
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q21.pcap",
+      "pcap_file_relative": "cap_q21.pcap",
+      "queue_id": 21,
+      "first_ts": 1776484989.790274,
+      "last_ts": 1776484989.790274,
+      "packet_count_scanned": 1
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q22.pcap",
+      "pcap_file_relative": "cap_q22.pcap",
+      "queue_id": 22,
+      "first_ts": null,
+      "last_ts": null,
+      "packet_count_scanned": 0
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q23.pcap",
+      "pcap_file_relative": "cap_q23.pcap",
+      "queue_id": 23,
+      "first_ts": 1776484989.79026,
+      "last_ts": 1776485080.50058,
+      "packet_count_scanned": 38683
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q24.pcap",
+      "pcap_file_relative": "cap_q24.pcap",
+      "queue_id": 24,
+      "first_ts": null,
+      "last_ts": null,
+      "packet_count_scanned": 0
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q25.pcap",
+      "pcap_file_relative": "cap_q25.pcap",
+      "queue_id": 25,
+      "first_ts": null,
+      "last_ts": null,
+      "packet_count_scanned": 0
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q26.pcap",
+      "pcap_file_relative": "cap_q26.pcap",
+      "queue_id": 26,
+      "first_ts": 1776484991.80941,
+      "last_ts": 1776485080.637898,
+      "packet_count_scanned": 208896
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q27.pcap",
+      "pcap_file_relative": "cap_q27.pcap",
+      "queue_id": 27,
+      "first_ts": 1776484991.427769,
+      "last_ts": 1776485080.694353,
+      "packet_count_scanned": 19107
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q28.pcap",
+      "pcap_file_relative": "cap_q28.pcap",
+      "queue_id": 28,
+      "first_ts": 1776484989.789783,
+      "last_ts": 1776485080.637917,
+      "packet_count_scanned": 208898
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q29.pcap",
+      "pcap_file_relative": "cap_q29.pcap",
+      "queue_id": 29,
+      "first_ts": 1776484989.790256,
+      "last_ts": 1776485080.500742,
+      "packet_count_scanned": 25697
+    },
+    {
+      "pcap_file": "E:\\pcap\\llama\\llama_pp\\llama_pp_247上\\cap_q30.pcap",
+      "pcap_file_relative": "cap_q30.pcap",
+      "queue_id": 30,
+      "first_ts": 1776484991.427796,
+      "last_ts": 1776485080.49832,
+      "packet_count_scanned": 12672
+    }
+  ]
+}

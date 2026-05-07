@@ -1,0 +1,34 @@
+{
+  "task": "gpt2_tp_gap25_pause3s_prefix20_slice20",
+  "source_root": "E:\\pcap\\训练\\TP",
+  "output_dir": "D:\\pythonproject\\hyper-optical\\gpt2\\tp_gap25_pause3s_prefix20_slice20",
+  "include_ports": [
+    "训练TP 1-前50",
+    "训练TP 30-前50"
+  ],
+  "selected_ports": [
+    "训练TP 1-前50",
+    "训练TP 30-前50"
+  ],
+  "prefix_mode": "packet",
+  "prefix_ratio": 0.2,
+  "burst_definition": "For each TP folder, merge selected cap_qx packets by timestamp; new burst/iteration starts when adjacent packet gap > 25.0 ms.",
+  "manual_pause_definition": "Adjacent packet gap > 3.0 seconds is recorded as manual pause caused by ten-round-stop collection.",
+  "slice_definition": "Each burst is divided into fixed 20.0 ms slices; rate = slice_bytes * 8 / fixed_slice_window.",
+  "outputs": {
+    "port_summary": "D:\\pythonproject\\hyper-optical\\gpt2\\tp_gap25_pause3s_prefix20_slice20\\port_summary.csv",
+    "queue_summary": "D:\\pythonproject\\hyper-optical\\gpt2\\tp_gap25_pause3s_prefix20_slice20\\queue_summary.csv",
+    "burst_summary": "D:\\pythonproject\\hyper-optical\\gpt2\\tp_gap25_pause3s_prefix20_slice20\\burst_summary.csv",
+    "iteration_summary": "D:\\pythonproject\\hyper-optical\\gpt2\\tp_gap25_pause3s_prefix20_slice20\\iteration_summary.csv",
+    "burst_slice_rate": "D:\\pythonproject\\hyper-optical\\gpt2\\tp_gap25_pause3s_prefix20_slice20\\burst_slice_rate.csv",
+    "manual_pause_summary": "D:\\pythonproject\\hyper-optical\\gpt2\\tp_gap25_pause3s_prefix20_slice20\\manual_pause_summary.csv",
+    "prefix_plans": "D:\\pythonproject\\hyper-optical\\gpt2\\tp_gap25_pause3s_prefix20_slice20\\prefix_plans.json"
+  },
+  "plot_files": [
+    "D:\\pythonproject\\hyper-optical\\gpt2\\tp_gap25_pause3s_prefix20_slice20\\训练TP 1-前50\\plot_slice_rate_20ms.png",
+    "D:\\pythonproject\\hyper-optical\\gpt2\\tp_gap25_pause3s_prefix20_slice20\\训练TP 1-前50\\plot_burst_avg_rate.png",
+    "D:\\pythonproject\\hyper-optical\\gpt2\\tp_gap25_pause3s_prefix20_slice20\\训练TP 30-前50\\plot_slice_rate_20ms.png",
+    "D:\\pythonproject\\hyper-optical\\gpt2\\tp_gap25_pause3s_prefix20_slice20\\训练TP 30-前50\\plot_burst_avg_rate.png"
+  ],
+  "elapsed_s": 441.7047781944275
+}

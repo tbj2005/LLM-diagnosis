@@ -1,0 +1,287 @@
+{
+  "capture_port": "训练DP245上",
+  "source_dir": "E:\\pcap\\训练\\DP\\训练DP245上",
+  "prefix_mode": "time",
+  "prefix_ratio": 0.2,
+  "pcap_count": 39,
+  "pcaps": [
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q0.pcap",
+      "queue_id": 0,
+      "first_ts": 1775122197.113204,
+      "last_ts": 1775122282.044649,
+      "packet_count_scanned": 835565
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q1.pcap",
+      "queue_id": 1,
+      "first_ts": 1775122197.13781,
+      "last_ts": 1775122282.043748,
+      "packet_count_scanned": 1027916
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q2.pcap",
+      "queue_id": 2,
+      "first_ts": 1775122197.113257,
+      "last_ts": 1775122282.044271,
+      "packet_count_scanned": 758223
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q3.pcap",
+      "queue_id": 3,
+      "first_ts": 1775122197.110919,
+      "last_ts": 1775122282.044407,
+      "packet_count_scanned": 1776898
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q4.pcap",
+      "queue_id": 4,
+      "first_ts": 1775122197.113293,
+      "last_ts": 1775122282.044676,
+      "packet_count_scanned": 837094
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q5.pcap",
+      "queue_id": 5,
+      "first_ts": 1775122197.11323,
+      "last_ts": 1775122282.044345,
+      "packet_count_scanned": 1444683
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q6.pcap",
+      "queue_id": 6,
+      "first_ts": 1775122197.105466,
+      "last_ts": 1775122282.044681,
+      "packet_count_scanned": 2225537
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q7.pcap",
+      "queue_id": 7,
+      "first_ts": 1775122197.105461,
+      "last_ts": 1775122282.044681,
+      "packet_count_scanned": 1177843
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q8.pcap",
+      "queue_id": 8,
+      "first_ts": 1775122198.534444,
+      "last_ts": 1775122282.044681,
+      "packet_count_scanned": 282540
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q9.pcap",
+      "queue_id": 9,
+      "first_ts": 1775122197.138188,
+      "last_ts": 1775122282.04465,
+      "packet_count_scanned": 539667
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q10.pcap",
+      "queue_id": 10,
+      "first_ts": 1775122197.105465,
+      "last_ts": 1775122282.044651,
+      "packet_count_scanned": 1522820
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q11.pcap",
+      "queue_id": 11,
+      "first_ts": 1775122197.105466,
+      "last_ts": 1775122282.045665,
+      "packet_count_scanned": 2241071
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q12.pcap",
+      "queue_id": 12,
+      "first_ts": 1775122197.105466,
+      "last_ts": 1775122282.044671,
+      "packet_count_scanned": 1469754
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q13.pcap",
+      "queue_id": 13,
+      "first_ts": 1775122197.113284,
+      "last_ts": 1775122282.044607,
+      "packet_count_scanned": 755176
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q14.pcap",
+      "queue_id": 14,
+      "first_ts": 1775122197.110918,
+      "last_ts": 1775122282.044677,
+      "packet_count_scanned": 1139381
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q15.pcap",
+      "queue_id": 15,
+      "first_ts": 1775122197.110907,
+      "last_ts": 1775122282.044609,
+      "packet_count_scanned": 1066580
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q16.pcap",
+      "queue_id": 16,
+      "first_ts": 1775122198.534413,
+      "last_ts": 1775122282.044681,
+      "packet_count_scanned": 153883
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q17.pcap",
+      "queue_id": 17,
+      "first_ts": 1775122197.112523,
+      "last_ts": 1775122282.043723,
+      "packet_count_scanned": 1714119
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q18.pcap",
+      "queue_id": 18,
+      "first_ts": 1775122197.112553,
+      "last_ts": 1775122282.044607,
+      "packet_count_scanned": 1444460
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q19.pcap",
+      "queue_id": 19,
+      "first_ts": 1775122197.105089,
+      "last_ts": 1775122282.044676,
+      "packet_count_scanned": 2616511
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q20.pcap",
+      "queue_id": 20,
+      "first_ts": 1775122197.113294,
+      "last_ts": 1775122282.044226,
+      "packet_count_scanned": 406059
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q21.pcap",
+      "queue_id": 21,
+      "first_ts": 1775122197.110906,
+      "last_ts": 1775122282.044645,
+      "packet_count_scanned": 2165289
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q22.pcap",
+      "queue_id": 22,
+      "first_ts": 1775122197.112551,
+      "last_ts": 1775122282.044681,
+      "packet_count_scanned": 876332
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q23.pcap",
+      "queue_id": 23,
+      "first_ts": 1775122197.105467,
+      "last_ts": 1775122282.044677,
+      "packet_count_scanned": 1190567
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q24.pcap",
+      "queue_id": 24,
+      "first_ts": 1775122197.113173,
+      "last_ts": 1775122282.044595,
+      "packet_count_scanned": 1131279
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q25.pcap",
+      "queue_id": 25,
+      "first_ts": 1775122197.112529,
+      "last_ts": 1775122282.043564,
+      "packet_count_scanned": 677550
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q26.pcap",
+      "queue_id": 26,
+      "first_ts": 1775122197.11329,
+      "last_ts": 1775122282.044642,
+      "packet_count_scanned": 1551987
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q27.pcap",
+      "queue_id": 27,
+      "first_ts": 1775122197.113268,
+      "last_ts": 1775122282.044701,
+      "packet_count_scanned": 1128871
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q28.pcap",
+      "queue_id": 28,
+      "first_ts": 1775122197.110918,
+      "last_ts": 1775122282.044651,
+      "packet_count_scanned": 953701
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q29.pcap",
+      "queue_id": 29,
+      "first_ts": 1775122197.110918,
+      "last_ts": 1775122282.04468,
+      "packet_count_scanned": 1148148
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q30.pcap",
+      "queue_id": 30,
+      "first_ts": 1775122197.112559,
+      "last_ts": 1775122282.044667,
+      "packet_count_scanned": 1474158
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q31.pcap",
+      "queue_id": 31,
+      "first_ts": 1775122197.110908,
+      "last_ts": 1775122282.044587,
+      "packet_count_scanned": 1059544
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q32.pcap",
+      "queue_id": 32,
+      "first_ts": 1775122197.105467,
+      "last_ts": 1775122282.046667,
+      "packet_count_scanned": 2500213
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q33.pcap",
+      "queue_id": 33,
+      "first_ts": 1775122197.113175,
+      "last_ts": 1775122282.053775,
+      "packet_count_scanned": 1143622
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q34.pcap",
+      "queue_id": 34,
+      "first_ts": 1775122197.110912,
+      "last_ts": 1775122282.044651,
+      "packet_count_scanned": 804383
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q35.pcap",
+      "queue_id": 35,
+      "first_ts": 1775122198.538658,
+      "last_ts": 1775122282.044677,
+      "packet_count_scanned": 78551
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q36.pcap",
+      "queue_id": 36,
+      "first_ts": 1775122197.113174,
+      "last_ts": 1775122282.044569,
+      "packet_count_scanned": 1815944
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q37.pcap",
+      "queue_id": 37,
+      "first_ts": 1775122197.137967,
+      "last_ts": 1775122282.044654,
+      "packet_count_scanned": 788326
+    },
+    {
+      "pcap_file": "E:\\pcap\\训练\\DP\\训练DP245上\\cap_q38.pcap",
+      "queue_id": 38,
+      "first_ts": 1775122197.112544,
+      "last_ts": 1775122282.044673,
+      "packet_count_scanned": 2600099
+    }
+  ],
+  "port_start_ts": 1775122197.105089,
+  "port_end_ts": 1775122282.053775,
+  "port_duration_s": 84.94868612289429,
+  "cutoff_ts": 1775122214.0948262,
+  "packet_count_scanned_for_prefix": 48524344
+}

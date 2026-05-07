@@ -1,0 +1,2 @@
+﻿capture_port,pause_id,prev_packet_ts,next_packet_ts,prev_packet_rel_s,next_packet_rel_s,gap_s,gap_ms,prev_burst_id,next_burst_id,block_id_before,block_id_after
+训练TP 30-前50,1,1775183004.680031,1775183295.25201,0.0,290.5719790458679,290.5719790458679,290571.9790458679,1,2,1,2

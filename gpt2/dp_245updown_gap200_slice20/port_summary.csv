@@ -1,0 +1,3 @@
+﻿capture_port,prefix_mode,prefix_ratio,cutoff_ts,selected_start_ts,selected_end_ts,selected_duration_s,total_packets,total_bytes,total_payload_bytes,avg_rate_bps_over_selected_range,burst_gap_ms,slice_ms,burst_count,iteration_count,parse_error_packets,protocols
+训练DP245上,time,0.2,1775122214.0948262,1775122197.105089,1775122213.897443,16.792354106903076,9490742,9368036836,8779610832,4463001090.311189,200.0,15.0,20,20,0,"{""RoCEv2_UDP"": 9490742}"
+训练DP245下,time,0.2,1775121946.3243382,1775121927.581291,1775121946.324338,18.74304699897766,6307078,6231715660,5840652528,2659851692.3485956,200.0,15.0,14,14,0,"{""TCP"": 965, ""RoCEv2_UDP"": 6306113}"

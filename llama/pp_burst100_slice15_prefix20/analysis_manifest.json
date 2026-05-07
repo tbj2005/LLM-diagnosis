@@ -1,0 +1,55 @@
+{
+  "task": "llama_pp_burst100_slice15_prefix20_time_separate_measurements",
+  "source_root": "E:\\pcap\\llama\\llama_pp",
+  "output_dir": "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20",
+  "include_dirs": [
+    "llama_pp_245上",
+    "llama_pp_245下",
+    "llama_pp_246上",
+    "llama_pp_246下",
+    "llama_pp_247上",
+    "llama_pp_247下"
+  ],
+  "selected_capture_dirs": [
+    "llama_pp_245上",
+    "llama_pp_245下",
+    "llama_pp_246上",
+    "llama_pp_246下",
+    "llama_pp_247上",
+    "llama_pp_247下"
+  ],
+  "measurement_assumption": "The six llama_pp folders are independent measurements, not simultaneous captures. Each folder is analyzed separately.",
+  "processing_policy": "For each folder: scan full timestamp range, keep first prefix_ratio time range, merge cap_qx packets by timestamp within the folder only, split burst by packet gap, slice each burst, and plot separately.",
+  "prefix_mode": "time",
+  "prefix_ratio": 0.2,
+  "prefix_definition": "keep packets with ts <= start_ts + prefix_ratio * (end_ts - start_ts) for each folder independently",
+  "burst_gap_ms": 100.0,
+  "burst_definition": "Within each folder's merged packet sequence, new burst starts when adjacent packet gap > 100.0 ms.",
+  "slice_ms": 15.0,
+  "slice_definition": "Each burst is divided into fixed 15.0 ms slices; rate_bps = slice_bytes * 8 / (15.0 ms).",
+  "recursive": false,
+  "make_overlay_plot": false,
+  "outputs": {
+    "capture_group_summary": "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\capture_group_summary.csv",
+    "queue_summary": "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\queue_summary.csv",
+    "burst_summary": "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\burst_summary.csv",
+    "iteration_summary": "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\iteration_summary.csv",
+    "burst_slice_rate": "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\burst_slice_rate.csv",
+    "prefix_plans": "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\prefix_plans.json"
+  },
+  "plot_files": [
+    "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\llama_pp_245上\\plot_slice_rate_15ms.png",
+    "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\llama_pp_245上\\plot_burst_avg_rate.png",
+    "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\llama_pp_245下\\plot_slice_rate_15ms.png",
+    "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\llama_pp_245下\\plot_burst_avg_rate.png",
+    "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\llama_pp_246上\\plot_slice_rate_15ms.png",
+    "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\llama_pp_246上\\plot_burst_avg_rate.png",
+    "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\llama_pp_246下\\plot_slice_rate_15ms.png",
+    "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\llama_pp_246下\\plot_burst_avg_rate.png",
+    "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\llama_pp_247上\\plot_slice_rate_15ms.png",
+    "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\llama_pp_247上\\plot_burst_avg_rate.png",
+    "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\llama_pp_247下\\plot_slice_rate_15ms.png",
+    "D:\\pythonproject\\hyper-optical\\llama\\pp_burst100_slice15_prefix20\\llama_pp_247下\\plot_burst_avg_rate.png"
+  ],
+  "elapsed_s": 220.31900429725647
+}

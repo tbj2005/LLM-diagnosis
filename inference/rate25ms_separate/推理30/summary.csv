@@ -1,0 +1,2 @@
+﻿capture_group,bin_ms,start_ts,end_ts,duration_s,total_packets,total_bytes,total_payload_bytes,avg_rate_bps_over_this_measurement,mean_bin_rate_bps,p50_bin_rate_bps,p95_bin_rate_bps,p99_bin_rate_bps,peak_bin_rate_bps,queue_count,parse_error_packets,protocols
+推理30,25.0,1775205881.430013,1775205912.465065,31.035052061080933,1343414,1475406576,1392110000,380320051.816562,380136960.0,0.0,2603351424.0,9785981107.2,10048384000.0,29,0,"{""TCP"": 204, ""RoCEv2_UDP"": 1343210}"

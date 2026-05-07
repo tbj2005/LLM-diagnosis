@@ -1,0 +1,32 @@
+{
+  "task": "port_gap_based_burst_and_20ms_slice_rate",
+  "source_root": "E:\\pcap\\训练\\DP",
+  "output_dir": "D:\\pythonproject\\hyper-optical\\gpt2\\dp_245updown_gap200_slice20",
+  "include_ports": [
+    "245上",
+    "245下"
+  ],
+  "selected_ports": [
+    "训练DP245上",
+    "训练DP245下"
+  ],
+  "prefix_mode": "time",
+  "prefix_ratio": 0.2,
+  "burst_definition": "For each capture port, merge all selected cap_qx packets by timestamp; a new burst/iteration starts when adjacent packet gap > 200.0 ms.",
+  "slice_definition": "Each burst is divided into fixed 15.0 ms slices; rate = slice_bytes * 8 / fixed_slice_window.",
+  "outputs": {
+    "port_summary": "D:\\pythonproject\\hyper-optical\\gpt2\\dp_245updown_gap200_slice20\\port_summary.csv",
+    "queue_summary": "D:\\pythonproject\\hyper-optical\\gpt2\\dp_245updown_gap200_slice20\\queue_summary.csv",
+    "burst_summary": "D:\\pythonproject\\hyper-optical\\gpt2\\dp_245updown_gap200_slice20\\burst_summary.csv",
+    "iteration_summary": "D:\\pythonproject\\hyper-optical\\gpt2\\dp_245updown_gap200_slice20\\iteration_summary.csv",
+    "burst_slice_rate": "D:\\pythonproject\\hyper-optical\\gpt2\\dp_245updown_gap200_slice20\\burst_slice_rate.csv",
+    "prefix_plans": "D:\\pythonproject\\hyper-optical\\gpt2\\dp_245updown_gap200_slice20\\prefix_plans.json"
+  },
+  "plot_files": [
+    "D:\\pythonproject\\hyper-optical\\gpt2\\dp_245updown_gap200_slice20\\训练DP245上\\plot_slice_rate_20ms.png",
+    "D:\\pythonproject\\hyper-optical\\gpt2\\dp_245updown_gap200_slice20\\训练DP245上\\plot_burst_avg_rate.png",
+    "D:\\pythonproject\\hyper-optical\\gpt2\\dp_245updown_gap200_slice20\\训练DP245下\\plot_slice_rate_20ms.png",
+    "D:\\pythonproject\\hyper-optical\\gpt2\\dp_245updown_gap200_slice20\\训练DP245下\\plot_burst_avg_rate.png"
+  ],
+  "elapsed_s": 663.8261163234711
+}
